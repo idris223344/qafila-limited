@@ -1,6 +1,1 @@
-.temp/
-.DS_Store
-/node_modules
-/.cache
-/.publish
-/dist
+node_modules
